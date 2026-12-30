@@ -104,3 +104,7 @@ I practise security concepts only in environments I own or have explicit permiss
 <div align="center">
   <sub>Still learning. Still building. One project at a time.</sub>
 </div>
+
+## Search Keywords
+
+software-engineering-student, java, python, android-development, android-java, xml-layouts, web-development, data-structures-and-algorithms, operating-systems, cybersecurity, ethical-hacking, linux, networking
