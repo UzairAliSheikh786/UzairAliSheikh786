@@ -1,72 +1,57 @@
 <div align="center">
 
 # Uzair Ali
-### Software Engineering Student · Software Developer · Cybersecurity Enthusiast
+### Software Engineering Student | Software Developer | Cybersecurity Enthusiast
 
-I build practical software projects and study how to make applications and systems more secure.  
-Currently strengthening my foundations in software engineering, secure development, networking, Linux, and ethical hacking.
+I build software projects and explore how to design, test, and secure applications.
+My current focus is Java/Python development, software engineering fundamentals, networking, Linux, and practical cybersecurity labs.
 
-[![GitHub](https://img.shields.io/badge/GitHub-UzairAliSheikh786-181717?style=flat-square&logo=github)](https://github.com/UzairAliSheikh786)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/uzair-ali-293040375/)
+[GitHub](https://github.com/UzairAliSheikh786) · [LinkedIn](https://www.linkedin.com/in/uzair-ali-293040375/)
 
 </div>
 
 ---
 
-## About Me
+## About
 
-- Software Engineering student focused on building a strong engineering foundation.
-- Interested in backend and application development, software design, and cybersecurity.
-- Learning offensive security through authorized labs and practical exercises.
-- I value readable code, honest documentation, secure defaults, and continuous improvement.
+- Software Engineering student building practical projects across application development and cybersecurity.
+- Interested in secure software development, backend systems, Android development, and offensive security fundamentals.
+- Practise security concepts in authorized labs and controlled environments.
+- Prefer maintainable code, clear documentation, input validation, and honest reporting of project limitations.
 
-## Technical Skills
+## Technical Focus
 
-| Area | Technologies and topics |
+| Area | Technologies / Topics |
 |---|---|
 | Programming | Java, Python, C, C++, JavaScript |
-| Web development | HTML, CSS, JavaScript |
-| Mobile development | Android fundamentals, Java, XML |
+| Application development | Android (Java/XML), HTML, CSS, JavaScript |
 | Software engineering | OOP, data structures, algorithms, design patterns, testing fundamentals |
 | Cybersecurity | Networking, Linux, web security fundamentals, threat modeling, ethical hacking labs |
-| Tools | Git, GitHub, GitHub Actions |
+| Tools | Git, GitHub, GitHub Actions, Wireshark / security lab tooling |
 
-*This list includes technologies I have used or am actively learning; proficiency varies by topic.*
+*This reflects technologies I have used or am actively learning; proficiency varies. I avoid presenting learning topics as professional certifications or expert-level skills.*
 
-## Featured Projects
+## Featured Work
 
-### Software Development
-
-| Project | What it demonstrates |
+| Project | Focus |
 |---|---|
-| [Document Management System](https://github.com/UzairAliSheikh786/Document-Management-System) | Java application using OOP, file handling, and a simple static Factory pattern. Includes a Java 17 GitHub Actions compilation check. |
+| [Enterprise Threat Modeling Framework](https://github.com/UzairAliSheikh786/Enterprise-Threat-Modeling-Framework) | Educational enterprise threat model using STRIDE, qualitative risk prioritization, Zero Trust control ideas, and incident-response planning. |
+| [UzA-Rat — Educational C2 Simulator](https://github.com/UzairAliSheikh786/UzA-Rat) | Controlled Python client/server lab for studying C2 communication patterns and network traffic. Uses a restricted demo command set; not a production remote-access tool. |
+| [Document Management System](https://github.com/UzairAliSheikh786/Document-Management-System) | Java OOP and file-handling application with a Java 17 GitHub Actions compilation workflow. |
+| [Cybersecurity Internship Portfolio](https://github.com/UzairAliSheikh786/the-arzens-cyber-security-internship) | Internship learning artifacts, security exercises, and governance documentation. |
 | [Frontend Code Collection](https://github.com/UzairAliSheikh786/Frontend-Code-Collection) | HTML, CSS, and JavaScript practice projects. |
-| [DSA Codes](https://github.com/UzairAliSheikh786/DSA-Codes) | C++ implementations and coursework covering sorting, searching, stacks, queues, linked lists, and related concepts. |
-| [C++ Fundamentals and OOP](https://github.com/UzairAliSheikh786/Cpp-Fundamentals-and-OOP) | C++ programming fundamentals and object-oriented programming practice. |
-| [Python Practice and Projects](https://github.com/UzairAliSheikh786/Python-Practice-and-Projects) | Python exercises, small programs, and introductory projects. |
+| [DSA Codes](https://github.com/UzairAliSheikh786/DSA-Codes) | C++ implementations and coursework covering core data structures and algorithms. |
 
-### Cybersecurity
+## Currently Improving
 
-| Project | What it demonstrates |
-|---|---|
-| [Enterprise Threat Modeling Framework](https://github.com/UzairAliSheikh786/Enterprise-Threat-Modeling-Framework) | Educational threat-modeling dashboard using STRIDE, qualitative risk prioritization, Zero Trust control ideas, and incident-response planning. |
-| [Cybersecurity Internship Portfolio](https://github.com/UzairAliSheikh786/the-arzens-cyber-security-internship) | Internship assignments, security labs, governance documentation, and methodology exercises. |
-| [UzA-Rat — Educational C2 Simulator](https://github.com/UzairAliSheikh786/UzA-Rat) | A localhost-focused lab simulator for understanding C2 communication patterns and network traffic analysis; restricted to safe demo commands. |
+- Java and Python code quality, testing, and maintainability.
+- Secure coding, authentication, authorization, and input validation.
+- Networking, Linux, and web application security fundamentals.
+- Threat modeling, technical documentation, and responsible security research.
 
-## Currently Working On
+## Responsible Security
 
-- Improving code quality, testing, and maintainability in Java and Python.
-- Practicing secure coding, input validation, and access-control concepts.
-- Strengthening networking, Linux, and web application security fundamentals.
-- Building and documenting projects with clear scope, limitations, and setup instructions.
-
-## Engineering Principles
-
-- Prefer clear, maintainable solutions over unnecessary complexity.
-- Validate inputs and enforce security checks on the server side.
-- Document assumptions, limitations, and setup steps honestly.
-- Test changes and verify results before calling work complete.
-- Practice cybersecurity only on systems and environments where I have permission.
+I only test systems that I own or have explicit permission to assess. Public repositories are educational demonstrations and should not be treated as production security tools unless independently reviewed and validated.
 
 ## Connect
 
@@ -74,5 +59,5 @@ Currently strengthening my foundations in software engineering, secure developme
 - [GitHub](https://github.com/UzairAliSheikh786)
 
 <div align="center">
-  <sub>Learning continuously · Building responsibly · Securing by design</sub>
+  <sub>Build clearly · Test carefully · Secure responsibly</sub>
 </div>
