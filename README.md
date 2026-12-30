@@ -50,6 +50,8 @@ Currently strengthening my foundations in software engineering, secure developme
 | Project | What it demonstrates |
 |---|---|
 | [Enterprise Threat Modeling Framework](https://github.com/UzairAliSheikh786/Enterprise-Threat-Modeling-Framework) | Educational threat-modeling dashboard using STRIDE, qualitative risk prioritization, Zero Trust control ideas, and incident-response planning. |
+| [Cybersecurity Internship Portfolio](https://github.com/UzairAliSheikh786/the-arzens-cyber-security-internship) | Internship assignments, security labs, governance documentation, and methodology exercises. |
+| [UzA-Rat — Educational C2 Simulator](https://github.com/UzairAliSheikh786/UzA-Rat) | A localhost-focused lab simulator for understanding C2 communication patterns and network traffic analysis; restricted to safe demo commands. |
 
 ## Currently Working On
 
