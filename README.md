@@ -15,7 +15,7 @@ Learning by building projects, experimenting with code, and understanding how so
 
 Hey! I'm Uzair, a **Software Engineering student** who enjoys learning new technologies and turning university concepts into practical projects.
 
-During my studies, I've explored programming, Android app development, software design, databases and operating systems. I'm also interested in networking and cybersecurity, especially understanding how applications and systems can be made safer.
+During my studies, I've explored programming, Android app development, software design and operating systems. I'm also interested in networking and cybersecurity, especially understanding how applications and systems can be made safer.
 
 I'm still learning, practising, and improving through coursework, personal projects and hands-on labs. I like experimenting, fixing bugs, and figuring out why something works — or why it doesn't.
 
@@ -75,7 +75,6 @@ I'm still learning, practising, and improving through coursework, personal proje
 - GitHub Actions
 - Android Studio
 - Visual Studio Code
-- Wireshark (learning and lab practice)
 
 *This stack reflects university coursework, projects and topics I'm learning. My experience level varies by technology — I'm always working to improve.*
 
