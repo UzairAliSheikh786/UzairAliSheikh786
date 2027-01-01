@@ -1,9 +1,9 @@
 <div align="center">
 
 # Uzair Ali
-### BS Software Engineering Student | Developer in Progress | Cybersecurity Enthusiast
+### BS Software Engineering Student | Software Developer | Cybersecurity Enthusiast
 
-Learning by building projects, experimenting with code, and understanding how software works.
+I build software projects while developing practical skills in Android, backend development, and cybersecurity.
 
 [GitHub](https://github.com/UzairAliSheikh786) · [LinkedIn](https://www.linkedin.com/in/uzair-ali-293040375/)
 
@@ -11,100 +11,52 @@ Learning by building projects, experimenting with code, and understanding how so
 
 ---
 
-## About Me
+## About
 
-Hey! I'm Uzair, a **Software Engineering student** who enjoys learning new technologies and turning university concepts into practical projects.
+I'm a Software Engineering student interested in building useful applications and understanding how to make software more reliable and secure. My work includes university projects, Android development, web applications, and hands-on cybersecurity learning.
 
-During my studies, I've explored programming, Android app development, software design and operating systems. I'm also interested in networking and cybersecurity, especially understanding how applications and systems can be made safer.
+I enjoy learning by building, testing, debugging, and documenting projects. I am continuing to strengthen my skills through practical work and authorized security labs.
 
-I'm still learning, practising, and improving through coursework, personal projects and hands-on labs. I like experimenting, fixing bugs, and figuring out why something works — or why it doesn't.
+## Featured Projects
 
-## My Stack & What I'm Learning
+| Project | What it is |
+| --- | --- |
+| [UZFIT — AI Fitness App](https://github.com/UzairAliSheikh786/UZFIT-AI-Fitness-App) | Android fitness application built with Java and XML, featuring fitness tracking and app functionality. |
+| [Niaz Cloth House](https://github.com/UzairAliSheikh786/Niaz-Cloth-House-Project-) | E-commerce website project for a clothing business, with product catalogue and shopping-focused experience. |
+| [Document Management System](https://github.com/UzairAliSheikh786/Document-Management-System) | Java project exploring document operations and object-oriented design patterns. |
+| [Enterprise Threat Modeling Framework](https://github.com/UzairAliSheikh786/Enterprise-Threat-Modeling-Framework) | Educational threat-modeling dashboard using STRIDE, risk prioritization, and security controls. |
+| [Cybersecurity Internship Portfolio](https://github.com/UzairAliSheikh786/the-arzens-cyber-security-internship) | Internship exercises, security labs, and governance documentation. |
 
-### Programming
-- Java
-- Python
-- C and C++
-- JavaScript
+## Technical Skills
 
-### Mobile App Development
-- Android Studio
-- Android development with Java and XML
-- Activities and Activity lifecycle
-- Intents (explicit and implicit)
-- Layouts, input controls and adapters
-- Fragments, menus, WebView and Maps
-- Basic data persistence
+**Programming:** Java, Python, C, C++, JavaScript
 
-### Web Development
-- HTML5
-- CSS3
-- JavaScript
-- Frontend fundamentals
+**Mobile:** Android Studio, Java, XML layouts, Activities, Intents, Fragments, local data persistence
 
-### Software Engineering
-- Object-Oriented Programming (OOP)
-- Data Structures and Algorithms
-- UML and class diagrams
-- Software design patterns
-- Software Development Life Cycle (SDLC)
-- Software requirements and feasibility
-- Software construction and testing fundamentals
-- Project management fundamentals
+**Web:** HTML, CSS, JavaScript, TypeScript fundamentals
 
-### Operating Systems & Computer Fundamentals
-- Process scheduling: FCFS, SJF and Round Robin
-- Process synchronization, race conditions and semaphores
-- Critical sections and Peterson's solution
-- Deadlocks and Banker's algorithm
-- Memory allocation: First Fit, Best Fit and Worst Fit
-- Virtual memory and FIFO, LRU and Optimal page replacement
-- Linux fundamentals
-- Computer networking fundamentals
+**Software Engineering:** OOP, data structures and algorithms, UML, design patterns, SDLC, debugging, and testing fundamentals
 
-### Cybersecurity
-- Networking and traffic analysis fundamentals
-- Linux and command-line practice
-- Threat modeling and STRIDE
-- Web security concepts
-- Ethical hacking practice in authorized labs
-- Security awareness and responsible testing
+**Cybersecurity:** Networking fundamentals, Linux, threat modeling (STRIDE), web security concepts, and authorized lab practice
 
-### Tools
-- Git and GitHub
-- GitHub Actions
-- Android Studio
-- Visual Studio Code
+**Tools:** Git, GitHub, GitHub Actions, Visual Studio Code, Android Studio
 
-*This stack reflects university coursework, projects and topics I'm learning. My experience level varies by technology — I'm always working to improve.*
+*My experience varies by technology. This list reflects coursework, projects, and areas I am actively developing.*
 
-## Projects I'm Working On
+## Current Focus
 
-- [Document Management System](https://github.com/UzairAliSheikh786/Document-Management-System) — Java-based document management project.
-- [Enterprise Threat Modeling Framework](https://github.com/UzairAliSheikh786/Enterprise-Threat-Modeling-Framework) — educational threat modeling and risk analysis.
-- [UzA-Rat — Educational C2 Simulator](https://github.com/UzairAliSheikh786/UzA-Rat) — a controlled Python client/server learning lab.
-- [Cybersecurity Internship Portfolio](https://github.com/UzairAliSheikh786/the-arzens-cyber-security-internship) — internship learning material and exercises.
-- [Frontend Code Collection](https://github.com/UzairAliSheikh786/Frontend-Code-Collection) — frontend practice.
-- [DSA Codes](https://github.com/UzairAliSheikh786/DSA-Codes) — data structures and algorithms practice.
+- Improving Android and backend development skills.
+- Writing cleaner, maintainable code and testing project functionality.
+- Building practical Python skills for automation.
+- Developing networking, Linux, and web-security knowledge through authorized labs.
+- Preparing projects and documentation for internship and FYP opportunities.
 
-## Currently Learning
+## Responsible Security Practice
 
-- Writing cleaner, more maintainable Java and Python.
-- Building better Android applications.
-- Improving software testing and debugging.
-- Understanding operating systems, networking and Linux more deeply.
-- Learning secure coding and practical cybersecurity.
-
-## A Note About Security
-
-I practise security concepts only in environments I own or have explicit permission to test. My public projects are learning projects and should not be considered production-ready security tools unless they have been independently reviewed.
+I practise cybersecurity only on systems I own or have explicit permission to test. Educational projects and lab exercises should not be treated as production-ready security tools without independent review.
 
 ---
 
 <div align="center">
-  <sub>Still learning. Still building. One project at a time.</sub>
+  <sub>Learning through building. Improving through practice.</sub>
 </div>
-
-## Search Keywords
-
-software-engineering-student, java, python, android-development, android-java, xml-layouts, web-development, data-structures-and-algorithms, operating-systems, cybersecurity, ethical-hacking, linux, networking
