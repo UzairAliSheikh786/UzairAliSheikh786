@@ -60,3 +60,7 @@ I practise cybersecurity only on systems I own or have explicit permission to te
 <div align="center">
   <sub>Learning through building. Improving through practice.</sub>
 </div>
+
+## Search Keywords
+
+uzair-ali, software-engineering-student, software-developer, cybersecurity-enthusiast, android-development, java, python, cpp, c-plus-plus, javascript, typescript, web-development, backend-development, software-engineering, object-oriented-programming, data-structures, algorithms, github-portfolio, academic-projects, android-apps, fastapi, react, nodejs, ethical-hacking, cybersecurity-labs, networking-fundamentals, linux, threat-modeling, secure-software-development, github-actions
